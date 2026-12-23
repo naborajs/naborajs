@@ -12,40 +12,24 @@
 
 My first project was a Python bot for Telegram. These days I’m building a voice assistant that can follow what’s on my screen, and I’m working on a quicker way to log a meal from a photo. When I’m away from the editor, I make gaming videos for [NS GAMMING](https://www.youtube.com/@Nishant_sarkar).
 
-## Featured Projects
+## 🚀 Featured Projects
 
-<table>
-<tr>
-  <td width="33%" valign="top">
-    <a href="https://github.com/naborajs/FudCast"><img src="https://naborajs.me/assets/projects/fudcast/showcase.webp" width="100%" alt="FudCast artwork" /><br/><strong>FudCast ↗</strong></a><br/>
-    <sub>Android · Kotlin</sub><br/><br/>Log meals from photos and barcodes. Keep your food diary on your phone.
-  </td>
-  <td width="33%" valign="top">
-    <a href="https://blog.naborajs.me"><img src="https://naborajs.me/assets/projects/openblog/showcase.webp" width="100%" alt="OpenBlog artwork" /><br/><strong>OpenBlog ↗</strong></a><br/>
-    <sub>Web · Publishing</sub><br/><br/>Browse stories, news and videos, or submit a draft through the <a href="https://github.com/naborajs/openblog">open API</a>.
-  </td>
-  <td width="33%" valign="top">
-    <a href="https://naborajs.me/portfolio"><img src="https://naborajs.me/assets/projects/nabovox/showcase.webp" width="100%" alt="NaboVox artwork" /><br/><strong>NaboVox ↗</strong></a><br/>
-    <sub>Windows · Rust</sub><br/><br/>I’m experimenting with voice interruptions and screen context in a desktop assistant.
-  </td>
-</tr>
-</table>
-
-### More things I’ve built
-
-| Project | What it does |
-| --- | --- |
-| [NishDrop](https://nish-drop.vercel.app) | Share files with a link. |
-| [NSGo](https://go.naborajs.me) | Manage sign-ins, sessions and app permissions across my tools. |
-| [EDITH + FRIDAY OS](https://github.com/naborajs/wb-agent) | Bring an AI assistant into WhatsApp. |
-| [AllyRadar](https://github.com/naborajs/allyradar) | Show Minecraft teammates where to find each other. |
-| [Nshorizon](https://github.com/naborajs/Nshorizon) | Explore a voxel engine built with Rust and wgpu. |
-| ☁️ **[NS Cloud Drive](https://github.com/naborajs/CloudDrive)** | A Windows virtual drive that brings cloud storage into File Explorer with on-demand access and intelligent caching. **v1.0.0 released — v1.1+ in development.** |
-| 🤖 **[Self-Hosted-AI-Assistant](https://github.com/naborajs/Self-Hosted-AI-Assistant)** | A self-hosted AI assistant powered by local LLMs, featuring memory, tool use, and integrations for WhatsApp and Telegram. |
-| 🧊 **[personal-3d-portfolio-template-V1](https://github.com/naborajs/personal-3d-portfolio-template-V1)** | An interactive 3D portfolio template with customizable configuration and a streamlined setup experience. |
-| 👻 **[Termux-Tor-IP-Rotator](https://github.com/naborajs/Termux-Tor-IP-Rotator)** | A Tor IP rotation utility for privacy experimentation and network configuration. |
-| 🛡️ **[NS-X-DDOS](https://github.com/naborajs/NS-X-DDOS)** | A network traffic simulation and stress-testing utility for authorized security testing and server resilience research. |
-| 🌸 **[birthday-bloom](https://github.com/naborajs/birthday-bloom)** | An animated birthday website generator featuring expressive visuals and a no-code customization experience. |
+| Project | Description | Tech Stack | Stars |
+| :--- | :--- | :---: | :---: |
+| 🥗 **[FudCast](https://github.com/naborajs/FudCast)** | Log meals from photos and barcodes in a local-first Android food diary. | `Kotlin` `Android` | ![Stars](https://img.shields.io/github/stars/naborajs/FudCast?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 📚 **[OpenBlog](https://blog.naborajs.me)** | Explore articles, news and videos or submit drafts through the [publishing API](https://github.com/naborajs/openblog). | `JavaScript` `REST` | ![Stars](https://img.shields.io/github/stars/naborajs/openblog?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🎙️ **[NaboVox](https://naborajs.me/portfolio)** | A Windows voice assistant in development with screen context and conversational interruptions. | `Rust` `Gemini Live` | Private |
+| 📦 **[NishDrop](https://nish-drop.vercel.app)** | Share files with a link. | `Web` | Private |
+| 🔑 **[NSGo](https://go.naborajs.me)** | Manage sign-ins, sessions and app permissions across my tools. | `OAuth 2.1` `OIDC` | Private |
+| 🤖 **[EDITH + FRIDAY OS](https://github.com/naborajs/wb-agent)** | Bring an AI assistant into WhatsApp. | `WhatsApp` `AI Agents` | ![Stars](https://img.shields.io/github/stars/naborajs/wb-agent?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 📍 **[AllyRadar](https://github.com/naborajs/allyradar)** | Show Minecraft teammates where to find each other. | `Minecraft` `Server plugin` | ![Stars](https://img.shields.io/github/stars/naborajs/allyradar?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🌌 **[Nshorizon](https://github.com/naborajs/Nshorizon)** | Explore a voxel engine built with Rust and wgpu. | `Rust` `wgpu` | ![Stars](https://img.shields.io/github/stars/naborajs/Nshorizon?style=flat-square&color=00FF41&labelColor=0d1117) |
+| ☁️ **[NS Cloud Drive](https://github.com/naborajs/CloudDrive)** | A Windows virtual drive that brings cloud storage into File Explorer with on-demand access and intelligent caching. **v1.0.0 released — v1.1+ in development.** | `Windows` `PowerShell` `rclone` `WinFsp` | ![Stars](https://img.shields.io/github/stars/naborajs/CloudDrive?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🤖 **[Self-Hosted-AI-Assistant](https://github.com/naborajs/Self-Hosted-AI-Assistant)** | A self-hosted AI assistant powered by local LLMs, featuring memory, tool use, and integrations for WhatsApp and Telegram. | `Ollama` `AI Agents` `WhatsApp/TG` | ![Stars](https://img.shields.io/github/stars/naborajs/Self-Hosted-AI-Assistant?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🧊 **[personal-3d-portfolio-template-V1](https://github.com/naborajs/personal-3d-portfolio-template-V1)** | An interactive 3D portfolio template with customizable configuration and a streamlined setup experience. | `3D Web` `Frontend` `TypeScript` | ![Stars](https://img.shields.io/github/stars/naborajs/personal-3d-portfolio-template-V1?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 👻 **[Termux-Tor-IP-Rotator](https://github.com/naborajs/Termux-Tor-IP-Rotator)** | A Tor IP rotation utility for privacy experimentation and network configuration. | `Shell` `Tor` `Privacy` | ![Stars](https://img.shields.io/github/stars/naborajs/Termux-Tor-IP-Rotator?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🛡️ **[NS-X-DDOS](https://github.com/naborajs/NS-X-DDOS)** | A network traffic simulation and stress-testing utility for authorized security testing and server resilience research. | `Security` `Networking` `CLI` | ![Stars](https://img.shields.io/github/stars/naborajs/NS-X-DDOS?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🌸 **[birthday-bloom](https://github.com/naborajs/birthday-bloom)** | An animated birthday website generator featuring expressive visuals and a no-code customization experience. | `TypeScript` `UI/UX` `Web` | ![Stars](https://img.shields.io/github/stars/naborajs/birthday-bloom?style=flat-square&color=00FF41&labelColor=0d1117) |
 
 [Browse all public repositories →](https://github.com/naborajs?tab=repositories)
 
