@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Naboraj Sarkar
 
-### Student Developer • AI Agent Builder • LLM Explorer • Automation & Cybersecurity Enthusiast
+### Student Developer • AI Agent Builder • Cloud & Linux Enthusiast • Cybersecurity Explorer
 
 <p align="center">
   <a href="https://naborajs.me" target="_blank">
@@ -29,9 +29,11 @@
 
 ## 🧠 About Me
 
-My first project was a Telegram bot written in Python. These days I build AI agents and desktop tools. [My website](https://naborajs.me) brings together my projects, games, and notes on topics from automation to cybersecurity.
+I started with a Python bot for Telegram. Now I build Android apps, desktop tools and AI agents, and run my own Ubuntu server on Oracle Cloud. [My website](https://naborajs.me) is home to my projects, games and notes on what I learn along the way.
 
-> “I measure a project’s success by how much easier it makes someone’s day.”
+> “The best way to understand technology is to build something with it.”
+
+**Currently building** · I’m working on [NaboVox](https://naborajs.me/portfolio), a Windows voice assistant. My next challenge is making interruptions feel as natural as they do in a conversation.
 
 ---
 
@@ -48,7 +50,27 @@ My first project was a Telegram bot written in Python. These days I build AI age
 | 💬 **[WB-Agent](https://github.com/naborajs/wb-agent)** | A WhatsApp AI assistant that answers customer questions, shares prices, and generates invoices. | `WhatsApp` `AI Agents` | ![Stars](https://img.shields.io/github/stars/naborajs/wb-agent?style=flat-square&color=00FF41&labelColor=0d1117) |
 | 🎙️ **[NaboVox](https://naborajs.me/portfolio)** | A Windows voice assistant that can follow what’s on screen. I plan to open-source it. | `Rust` `Gemini Live` | — |
 
+<!-- stars -->
+⭐ **334 stars** across my public repositories, excluding forks.
+<!-- /stars -->
+
 [Browse all public repositories →](https://github.com/naborajs?tab=repositories)
+
+### 📦 Latest Releases
+
+<!-- releases -->
+- [FudCast · v1.0.2](https://github.com/naborajs/FudCast/releases/tag/v1.0.2) · 2026-12-23
+- [CloudDrive · v2.1.3](https://github.com/naborajs/CloudDrive/releases/tag/v2.1.3) · 2026-12-23
+- [birthday-bloom · v3.6.0](https://github.com/naborajs/birthday-bloom/releases/tag/v3.6.0) · 2026-12-05
+<!-- /releases -->
+
+### 📝 Latest from [OpenBlog](https://blog.naborajs.me)
+
+<!-- articles -->
+- [Rootkit Scanning on Ubuntu 26.04: Detect Rootkits with rkhunter and chkrootkit](https://blog.naborajs.me/articles/rootkit-scanning-on-ubuntu-26-04-detect-rootkits-with-rkhunter-and-chkrootkit-e5b1da6358)
+- [Prometheus on Ubuntu 26.04: Install, Configure, and Monitor Host Metrics with Node Exporter](https://blog.naborajs.me/articles/prometheus-on-ubuntu-26-04-install-configure-and-monitor-host-metrics-with-node-expor-cf1435a8b1)
+- [Nano on Ubuntu 26.04: Simple Text Editing from the Terminal](https://blog.naborajs.me/articles/nano-on-ubuntu-26-04-simple-text-editing-from-the-terminal-440cea1d37)
+<!-- /articles -->
 
 ## 🛠️ Tech Stack & Tools
 
@@ -77,9 +99,18 @@ My first project was a Telegram bot written in Python. These days I build AI age
   <img src="https://img.shields.io/badge/Termux-Mobile_Linux-36465D?style=flat-square&amp;labelColor=0d1117&amp;logo=gnubash&amp;logoColor=white" alt="Termux · Mobile Linux" />
 </p>
 
+#### 🗄️ Databases &amp; Deployment
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,vercel,netlify&amp;perline=6" alt="PostgreSQL, Supabase, SQLite, Vercel and Netlify" /><br/>
+  <img src="https://img.shields.io/badge/SSH-Self_Hosting-166B64?style=flat-square&amp;labelColor=0d1117&amp;logo=gnubash" alt="SSH and self-hosting" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-315B99?style=flat-square&amp;labelColor=0d1117&amp;logo=githubactions" alt="GitHub Actions CI/CD" />
+</p>
+
 #### 🧠 AI &amp; Bot Automation
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Gemini-Live-385BB5?style=flat-square&amp;labelColor=0d1117&amp;logo=googlegemini" alt="Gemini Live" />
   <img src="https://img.shields.io/badge/Ollama-Local_LLMs-444B56?style=flat-square&amp;labelColor=0d1117&amp;logo=ollama&amp;logoColor=white" alt="Ollama · Local LLMs" />
   <img src="https://img.shields.io/badge/AI_Agents-Memory_%26_Tool_Calling-166B64?style=flat-square&amp;labelColor=0d1117&amp;logo=googlegemini&amp;logoColor=white" alt="AI Agents · Memory &amp; Tool Calling" />
   <br/>
@@ -98,6 +129,14 @@ My first project was a Telegram bot written in Python. These days I build AI age
 </div>
 
 ---
+
+## 🏅 Certifications & Achievements
+
+- **Google** · AI Essentials Specialization and Prompting Essentials Specialization
+- **IICT and AI Skills House** · Foundation Course on AI Readiness
+- **GitHub** · Starstruck and Pull Shark ×2
+
+[View my certificates →](https://naborajs.me/certifications)
 
 ## 📊 GitHub Analytics & Activity
 
