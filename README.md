@@ -29,21 +29,24 @@
 
 ## 🧠 About Me
 
-I started with a Telegram bot in Python. Now I build AI agents and desktop tools, and I write about what I learn on [OpenBlog](https://blog.naborajs.me). One project I’m especially proud of is **[NS Cloud Drive](https://github.com/naborajs/CloudDrive)**, a source-available Windows app that brings cloud files into File Explorer.
+My first project was a Telegram bot written in Python. These days I build AI agents and desktop tools. [My website](https://naborajs.me) brings together my projects, games, and notes on topics from automation to cybersecurity.
 
 > “I measure a project’s success by how much easier it makes someone’s day.”
 
 ---
 
-## 🚀 Featured Open Source Projects
+## 🚀 Featured Projects
 
 | Project | Description | Tech Stack | Stars |
 | :--- | :--- | :---: | :---: |
 | 🌸 **[Birthday Bloom](https://github.com/naborajs/birthday-bloom)** | Create a personalized, animated birthday website without writing code. | `TypeScript` `UI/UX` `Web` | ![Stars](https://img.shields.io/github/stars/naborajs/birthday-bloom?style=flat-square&color=00FF41&labelColor=0d1117) |
+| ☁️ **[NS Cloud Drive](https://github.com/naborajs/CloudDrive)** | Browse cloud files in Windows File Explorer and download them on demand. Source available for non-commercial use. | `Windows` `rclone` `WinFsp` | ![Stars](https://img.shields.io/github/stars/naborajs/CloudDrive?style=flat-square&color=00FF41&labelColor=0d1117) |
 | 👻 **[Termux-Tor-IP-Rotator](https://github.com/naborajs/Termux-Tor-IP-Rotator)** | A command-line utility for experimenting with Tor on Android. | `Shell` `Tor` `Privacy` | ![Stars](https://img.shields.io/github/stars/naborajs/Termux-Tor-IP-Rotator?style=flat-square&color=00FF41&labelColor=0d1117) |
 | 🧊 **[Personal 3D Portfolio Template](https://github.com/naborajs/personal-3d-portfolio-template-V1)** | Customize an interactive 3D portfolio with your own projects and links. | `3D Web` `Frontend` `TypeScript` | ![Stars](https://img.shields.io/github/stars/naborajs/personal-3d-portfolio-template-V1?style=flat-square&color=00FF41&labelColor=0d1117) |
 | 🥗 **[FudCast](https://github.com/naborajs/FudCast)** | Log meals from photos and barcodes in a local-first Android food diary. | `Kotlin` `Android` | ![Stars](https://img.shields.io/github/stars/naborajs/FudCast?style=flat-square&color=00FF41&labelColor=0d1117) |
 | 📚 **[OpenBlog](https://github.com/naborajs/openblog)** | Read [articles and news](https://blog.naborajs.me) or submit drafts through the publishing API. | `JavaScript` `REST` | ![Stars](https://img.shields.io/github/stars/naborajs/openblog?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 💬 **[WB-Agent](https://github.com/naborajs/wb-agent)** | A WhatsApp AI assistant that answers customer questions, shares prices, and generates invoices. | `WhatsApp` `AI Agents` | ![Stars](https://img.shields.io/github/stars/naborajs/wb-agent?style=flat-square&color=00FF41&labelColor=0d1117) |
+| 🎙️ **[NaboVox](https://naborajs.me/portfolio)** | A Windows voice assistant that can follow what’s on screen. I plan to open-source it. | `Rust` `Gemini Live` | — |
 
 [Browse all public repositories →](https://github.com/naborajs?tab=repositories)
 
