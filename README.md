@@ -29,11 +29,11 @@
 
 ## 🧠 About Me
 
-I started with a Python bot for Telegram. Now I build Android apps, desktop tools and AI agents, and run my own Ubuntu server on Oracle Cloud. [My website](https://naborajs.me) is home to my projects, games and notes on what I learn along the way.
+I started with a Python bot for Telegram. Now I build Android apps, desktop tools and AI agents, and run my own Ubuntu server. [My website](https://naborajs.me) is home to my projects, games and notes on what I learn along the way.
 
 > “The best way to understand technology is to build something with it.”
 
-**Currently building** · I’m working on [NaboVox](https://naborajs.me/portfolio), a Windows voice assistant. My next challenge is making interruptions feel as natural as they do in a conversation.
+**Currently building** · I’m working on the projects featured below.
 
 ---
 
@@ -56,23 +56,10 @@ I started with a Python bot for Telegram. Now I build Android apps, desktop tool
 
 [Browse all public repositories →](https://github.com/naborajs?tab=repositories)
 
-### 📦 Latest Releases
-
-<!-- releases -->
-- [FudCast · v1.1.0](https://github.com/naborajs/FudCast/releases/tag/v1.1.0) · 2026-12-23
-- [CloudDrive · v2.1.3](https://github.com/naborajs/CloudDrive/releases/tag/v2.1.3) · 2026-12-23
-- [birthday-bloom · v3.6.0](https://github.com/naborajs/birthday-bloom/releases/tag/v3.6.0) · 2026-12-05
-<!-- /releases -->
-
-### 📝 Latest from [OpenBlog](https://blog.naborajs.me)
-
-<!-- articles -->
-- [Rootkit Scanning on Ubuntu 26.04: Detect Rootkits with rkhunter and chkrootkit](https://blog.naborajs.me/articles/rootkit-scanning-on-ubuntu-26-04-detect-rootkits-with-rkhunter-and-chkrootkit-e5b1da6358)
-- [Prometheus on Ubuntu 26.04: Install, Configure, and Monitor Host Metrics with Node Exporter](https://blog.naborajs.me/articles/prometheus-on-ubuntu-26-04-install-configure-and-monitor-host-metrics-with-node-expor-cf1435a8b1)
-- [Nano on Ubuntu 26.04: Simple Text Editing from the Terminal](https://blog.naborajs.me/articles/nano-on-ubuntu-26-04-simple-text-editing-from-the-terminal-440cea1d37)
-<!-- /articles -->
-
 ## 🛠️ Tech Stack & Tools
+
+<details>
+<summary><strong>Click to explore my tech stack and tools</strong></summary>
 
 <div align="center">
 
@@ -128,6 +115,8 @@ I started with a Python bot for Telegram. Now I build Android apps, desktop tool
 
 </div>
 
+</details>
+
 ---
 
 ## 🏅 Certifications & Achievements
@@ -182,7 +171,9 @@ I started with a Python bot for Telegram. Now I build Android apps, desktop tool
 
 ## Connect With Me
 
-Have an idea for a project or found a bug? Open an issue on the repo or send me a message.
+[Find all my social profiles on my website →](https://naborajs.me/social)
+
+Have an idea or found a bug? Open an issue on the repo or send me a message.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/naboraj-sarkar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969AB?style=for-the-badge" /></a>
