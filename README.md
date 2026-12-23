@@ -67,11 +67,12 @@ My first project was a Telegram bot written in Python. These days I build AI age
   <img src="https://img.shields.io/badge/Android_Studio-Kotlin-385BB5?style=flat-square&amp;labelColor=0d1117&amp;logo=androidstudio&amp;logoColor=white" alt="Android Studio · Kotlin" />
 </p>
 
-#### 🐧 Linux, Infrastructure &amp; Tools
+#### 🐧 Cloud, Linux &amp; Infrastructure
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,githubactions,cloudflare&amp;perline=6" alt="Linux, Ubuntu, Docker, Git, GitHub Actions and Cloudflare" />
   <br/>
+  <img src="https://img.shields.io/badge/Oracle_Cloud-Infrastructure_%28OCI%29-C74634?style=flat-square&amp;labelColor=0d1117" alt="Oracle Cloud Infrastructure (OCI)" />
   <img src="https://img.shields.io/badge/Linux-Ubuntu_Server-C44716?style=flat-square&amp;labelColor=0d1117&amp;logo=ubuntu&amp;logoColor=white" alt="Linux · Ubuntu Server" />
   <img src="https://img.shields.io/badge/Termux-Mobile_Linux-36465D?style=flat-square&amp;labelColor=0d1117&amp;logo=gnubash&amp;logoColor=white" alt="Termux · Mobile Linux" />
 </p>
