@@ -59,7 +59,7 @@ I started with a Python bot for Telegram. Now I build Android apps, desktop tool
 ### 📦 Latest Releases
 
 <!-- releases -->
-- [FudCast · v1.0.2](https://github.com/naborajs/FudCast/releases/tag/v1.0.2) · 2026-12-23
+- [FudCast · v1.1.0](https://github.com/naborajs/FudCast/releases/tag/v1.1.0) · 2026-12-23
 - [CloudDrive · v2.1.3](https://github.com/naborajs/CloudDrive/releases/tag/v2.1.3) · 2026-12-23
 - [birthday-bloom · v3.6.0](https://github.com/naborajs/birthday-bloom/releases/tag/v3.6.0) · 2026-12-05
 <!-- /releases -->
