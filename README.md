@@ -54,18 +54,44 @@ My first project was a Telegram bot written in Python. These days I build AI age
 
 <div align="center">
 
-#### 💻 Languages, Frameworks & Infrastructure
+#### 💻 Languages &amp; Web Development
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,bash,nextjs,react,nodejs,tailwind,linux,docker,git,githubactions&perline=6" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=rust,kotlin,python,ts,js,bash,react,nextjs,nodejs,tailwind,html,css&amp;perline=6" alt="Rust, Kotlin, Python, TypeScript, JavaScript, Bash, React, Next.js, Node.js, Tailwind CSS, HTML and CSS" />
 </p>
 
-#### 🧠 AI, Security & Messaging Ecosystem
+#### 📱 Android Development
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Local_LLMs-000000?style=flat-square&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Agents-Memory_&_Tool_Calling-00FF41?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/WhatsApp_&_Telegram-Bot_Automation-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tor_&_Privacy-Network_Security-7D4698?style=flat-square&logo=torproject&logoColor=white" />
-  <img src="https://img.shields.io/badge/Termux-Mobile_Linux-000000?style=flat-square&logo=termux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-Development-23794C?style=flat-square&amp;labelColor=0d1117&amp;logo=android&amp;logoColor=white" alt="Android · Development" />
+  <img src="https://img.shields.io/badge/Android_Studio-Kotlin-385BB5?style=flat-square&amp;labelColor=0d1117&amp;logo=androidstudio&amp;logoColor=white" alt="Android Studio · Kotlin" />
+</p>
+
+#### 🐧 Linux, Infrastructure &amp; Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,githubactions,cloudflare&amp;perline=6" alt="Linux, Ubuntu, Docker, Git, GitHub Actions and Cloudflare" />
+  <br/>
+  <img src="https://img.shields.io/badge/Linux-Ubuntu_Server-C44716?style=flat-square&amp;labelColor=0d1117&amp;logo=ubuntu&amp;logoColor=white" alt="Linux · Ubuntu Server" />
+  <img src="https://img.shields.io/badge/Termux-Mobile_Linux-36465D?style=flat-square&amp;labelColor=0d1117&amp;logo=gnubash&amp;logoColor=white" alt="Termux · Mobile Linux" />
+</p>
+
+#### 🧠 AI &amp; Bot Automation
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Ollama-Local_LLMs-444B56?style=flat-square&amp;labelColor=0d1117&amp;logo=ollama&amp;logoColor=white" alt="Ollama · Local LLMs" />
+  <img src="https://img.shields.io/badge/AI_Agents-Memory_%26_Tool_Calling-166B64?style=flat-square&amp;labelColor=0d1117&amp;logo=googlegemini&amp;logoColor=white" alt="AI Agents · Memory &amp; Tool Calling" />
+  <br/>
+  <img src="https://img.shields.io/badge/WhatsApp-Bot_Automation-187944?style=flat-square&amp;labelColor=0d1117&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp · Bot Automation" />
+  <img src="https://img.shields.io/badge/Telegram-Bot_Automation-1478AD?style=flat-square&amp;labelColor=0d1117&amp;logo=telegram&amp;logoColor=white" alt="Telegram · Bot Automation" />
+</p>
+
+#### 🛡️ Security &amp; Privacy
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Security-315B99?style=flat-square&amp;labelColor=0d1117&amp;logo=owasp&amp;logoColor=white" alt="AI · Security" />
+  <img src="https://img.shields.io/badge/Tor-Network_Privacy-7D4698?style=flat-square&amp;labelColor=0d1117&amp;logo=torproject&amp;logoColor=white" alt="Tor · Network Privacy" />
+  <img src="https://img.shields.io/badge/Network-Security-385367?style=flat-square&amp;labelColor=0d1117&amp;logo=wireshark&amp;logoColor=white" alt="Network · Security" />
 </p>
 
 </div>
