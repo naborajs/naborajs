@@ -1,57 +1,53 @@
-<div align="center">
-
-# Hi 👋, I'm Naboraj Sarkar
-
-### Student Developer • AI Agent Builder • LLM Explorer • Automation & Security Enthusiast
+<h1 align="center">Hi, I’m Naboraj Sarkar 👋</h1>
+<p align="center"><strong>Student developer · AI tools · Android · Web</strong></p>
 
 <p align="center">
-  <a href="https://naborajs.me" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Website-naborajs.me-00FF41?style=for-the-badge&labelColor=0d1117" alt="Website" />
-  </a>
-  <a href="mailto:msg@naborajs.me">
-    <img src="https://img.shields.io/badge/📫_Email-msg%40naborajs.me-3b82f6?style=for-the-badge&labelColor=0d1117" alt="Email" />
-  </a>
-  <a href="https://github.com/naborajs/who-is-naboraj-sarkar">
-    <img src="https://img.shields.io/badge/📖_Read-My_Full_Story-a855f7?style=for-the-badge&labelColor=0d1117" alt="Full Story" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=naborajs&label=Profile%20Views&color=00FF41&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
+  <a href="https://naborajs.me/portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-125E60?style=for-the-badge" /></a>
+  <a href="https://blog.naborajs.me"><img alt="OpenBlog" src="https://img.shields.io/badge/OpenBlog-885122?style=for-the-badge" /></a>
+  <a href="https://github.com/naborajs/who-is-naboraj-sarkar"><img alt="My story" src="https://img.shields.io/badge/My_story-574192?style=for-the-badge" /></a>
+  <a href="mailto:msg@naborajs.me"><img alt="Email" src="https://img.shields.io/badge/Email-243149?style=for-the-badge" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Line" width="100%" />
+<p align="center"><img src="https://komarev.com/ghpvc/?username=naborajs&label=Profile%20Views&color=00FF41&style=for-the-badge&labelColor=0d1117" alt="Profile Views" /></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=Build+%E2%86%92+Break+%E2%86%92+Understand+%E2%86%92+Improve+%E2%86%92+Repeat.;Self-Hosted+LLMs%2C+AI+Agents%2C+Security+%26+Automation;The+Future+is+Built%2C+Not+Waited+For." alt="Typing SVG" />
-</p>
+My first project was a Python bot for Telegram. These days I’m building a voice assistant that can follow what’s on my screen, and I’m working on a quicker way to log a meal from a photo. When I’m away from the editor, I make gaming videos for [NS GAMMING](https://www.youtube.com/@Nishant_sarkar).
 
-</div>
+## Featured Projects
 
----
+<table>
+<tr>
+  <td width="33%" valign="top">
+    <a href="https://github.com/naborajs/FudCast"><img src="https://naborajs.me/assets/projects/fudcast/showcase.webp" width="100%" alt="FudCast artwork" /><br/><strong>FudCast ↗</strong></a><br/>
+    <sub>Android · Kotlin</sub><br/><br/>Log meals from photos and barcodes. Keep your food diary on your phone.
+  </td>
+  <td width="33%" valign="top">
+    <a href="https://blog.naborajs.me"><img src="https://naborajs.me/assets/projects/openblog/showcase.webp" width="100%" alt="OpenBlog artwork" /><br/><strong>OpenBlog ↗</strong></a><br/>
+    <sub>Web · Publishing</sub><br/><br/>Browse stories, news and videos, or submit a draft through the <a href="https://github.com/naborajs/openblog">open API</a>.
+  </td>
+  <td width="33%" valign="top">
+    <a href="https://naborajs.me/portfolio"><img src="https://naborajs.me/assets/projects/nabovox/showcase.webp" width="100%" alt="NaboVox artwork" /><br/><strong>NaboVox ↗</strong></a><br/>
+    <sub>Windows · Rust</sub><br/><br/>I’m experimenting with voice interruptions and screen context in a desktop assistant.
+  </td>
+</tr>
+</table>
 
-## 🧠 About Me
+### More things I’ve built
 
-I’m a student and developer who learns by building in public. What started as a simple Python Telegram bot grew into a passion for AI agents, full-stack development, cybersecurity, and open source. I’m driven by curiosity and a desire to understand how things work under the hood.
+| Project | What it does |
+| --- | --- |
+| [NishDrop](https://nish-drop.vercel.app) | Share files with a link. |
+| [NSGo](https://go.naborajs.me) | Manage sign-ins, sessions and app permissions across my tools. |
+| [EDITH + FRIDAY OS](https://github.com/naborajs/wb-agent) | Bring an AI assistant into WhatsApp. |
+| [AllyRadar](https://github.com/naborajs/allyradar) | Show Minecraft teammates where to find each other. |
+| [Nshorizon](https://github.com/naborajs/Nshorizon) | Explore a voxel engine built with Rust and wgpu. |
+| ☁️ **[NS Cloud Drive](https://github.com/naborajs/CloudDrive)** | A Windows virtual drive that brings cloud storage into File Explorer with on-demand access and intelligent caching. **v1.0.0 released — v1.1+ in development.** |
+| 🤖 **[Self-Hosted-AI-Assistant](https://github.com/naborajs/Self-Hosted-AI-Assistant)** | A self-hosted AI assistant powered by local LLMs, featuring memory, tool use, and integrations for WhatsApp and Telegram. |
+| 🧊 **[personal-3d-portfolio-template-V1](https://github.com/naborajs/personal-3d-portfolio-template-V1)** | An interactive 3D portfolio template with customizable configuration and a streamlined setup experience. |
+| 👻 **[Termux-Tor-IP-Rotator](https://github.com/naborajs/Termux-Tor-IP-Rotator)** | A Tor IP rotation utility for privacy experimentation and network configuration. |
+| 🛡️ **[NS-X-DDOS](https://github.com/naborajs/NS-X-DDOS)** | A network traffic simulation and stress-testing utility for authorized security testing and server resilience research. |
+| 🌸 **[birthday-bloom](https://github.com/naborajs/birthday-bloom)** | An animated birthday website generator featuring expressive visuals and a no-code customization experience. |
 
-My philosophy is simple:
-> **`Build → Break → Understand → Improve → Repeat.`**
-
-- 🌐 Building and maintaining **[naborajs.me](https://naborajs.me)** as my personal web ecosystem and digital lab.
-- 🎮 Creating gaming content and sharpening video production through **NS GAMMING**.
-- 🤝 **Open to Collaborate:** Always happy to connect with people who enjoy **building real things instead of just talking about them**. Open an issue, start a discussion, or reach out at **[msg@naborajs.me](mailto:msg@naborajs.me)**.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Stars |
-| :--- | :--- | :---: | :---: |
-| ☁️ **[NS Cloud Drive](https://github.com/naborajs/CloudDrive)** | A Windows virtual drive that brings cloud storage into File Explorer with on-demand access and intelligent caching. **v1.0.0 released — v1.1+ in development.** | `Windows` `PowerShell` `rclone` `WinFsp` | ![Stars](https://img.shields.io/github/stars/naborajs/CloudDrive?style=flat-square&color=00FF41&labelColor=0d1117) |
-| 🤖 **[Self-Hosted-AI-Assistant](https://github.com/naborajs/Self-Hosted-AI-Assistant)** | A self-hosted AI assistant powered by local LLMs, featuring memory, tool use, and integrations for WhatsApp and Telegram. | `Ollama` `AI Agents` `WhatsApp/TG` | ![Stars](https://img.shields.io/github/stars/naborajs/Self-Hosted-AI-Assistant?style=flat-square&color=00FF41&labelColor=0d1117) |
-| 🧊 **[personal-3d-portfolio-template-V1](https://github.com/naborajs/personal-3d-portfolio-template-V1)** | An interactive 3D portfolio template with customizable configuration and a streamlined setup experience. | `3D Web` `Frontend` `TypeScript` | ![Stars](https://img.shields.io/github/stars/naborajs/personal-3d-portfolio-template-V1?style=flat-square&color=00FF41&labelColor=0d1117) |
-| 👻 **[Termux-Tor-IP-Rotator](https://github.com/naborajs/Termux-Tor-IP-Rotator)** | A Tor IP rotation utility for privacy experimentation and network configuration. | `Shell` `Tor` `Privacy` | ![Stars](https://img.shields.io/github/stars/naborajs/Termux-Tor-IP-Rotator?style=flat-square&color=00FF41&labelColor=0d1117) |
-| 🛡️ **[NS-X-DDOS](https://github.com/naborajs/NS-X-DDOS)** | A network traffic simulation and stress-testing utility for authorized security testing and server resilience research. | `Security` `Networking` `CLI` | ![Stars](https://img.shields.io/github/stars/naborajs/NS-X-DDOS?style=flat-square&color=00FF41&labelColor=0d1117) |
-| 🌸 **[birthday-bloom](https://github.com/naborajs/birthday-bloom)** | An animated birthday website generator featuring expressive visuals and a no-code customization experience. | `TypeScript` `UI/UX` `Web` | ![Stars](https://img.shields.io/github/stars/naborajs/birthday-bloom?style=flat-square&color=00FF41&labelColor=0d1117) |
-
----
+[Browse all public repositories →](https://github.com/naborajs?tab=repositories)
 
 ## 🛠️ Tech Stack & Tools
 
@@ -117,32 +113,18 @@ My philosophy is simple:
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
+
+Have an idea for a project or found a bug? Open an issue on the repo or send me a message.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/naboraj-sarkar" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" width="40" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://twitter.com/NSGAMMING699" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="40" alt="Twitter / X"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@Nishant_sarkar" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" width="40" alt="YouTube"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://discord.gg/WP3YkTkcJE" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" width="40" alt="Discord"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/naborajs" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://wa.me/918900653250?text=Hi%20Naboraj%2C%20I%20found%20you%20via%20GitHub." target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" width="40" alt="WhatsApp"/>
-  </a>
+  <a href="https://www.linkedin.com/in/naboraj-sarkar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969AB?style=for-the-badge" /></a>
+  <a href="https://twitter.com/NSGAMMING699"><img alt="X" src="https://img.shields.io/badge/X-24292F?style=for-the-badge" /></a>
+  <a href="https://www.youtube.com/@Nishant_sarkar"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-BD2424?style=for-the-badge" /></a>
+  <a href="https://discord.gg/WP3YkTkcJE"><img alt="Discord" src="https://img.shields.io/badge/Discord-5057BE?style=for-the-badge" /></a>
+  <a href="https://instagram.com/naborajs"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-AC306C?style=for-the-badge" /></a>
+  <a href="https://wa.me/918900653250?text=Hi%20Naboraj%2C%20I%20found%20you%20via%20GitHub."><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-16734B?style=for-the-badge" /></a>
+  <a href="mailto:msg@naborajs.me"><img alt="Email" src="https://img.shields.io/badge/Email-243149?style=for-the-badge" /></a>
 </p>
 
 ---
