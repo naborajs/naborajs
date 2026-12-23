@@ -4,8 +4,6 @@
 
 ### Student Developer • AI Agent Builder • LLM Explorer • Automation & Security Enthusiast
 
-*Turning curiosity into code: building self-hosted AI agents, automation systems, 3D web platforms, and security tools while exploring how software and the internet work under the hood.*
-
 <p align="center">
   <a href="https://naborajs.me" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Website-naborajs.me-00FF41?style=for-the-badge&labelColor=0d1117" alt="Website" />
@@ -31,9 +29,7 @@
 
 ## 🧠 About Me
 
-I didn't set out to become a developer. I started by trying to automate one boring task with a Python Telegram bot. Out of pure curiosity, that single script snowballed into self-hosted AI assistants, full-stack web apps, security tools, and open-source templates.
-
-I'm a student who learns by building in public and breaking things until they make sense. Rather than just using high-level tools, I like digging into how things actually work underneath, from hosting local LLMs with Ollama and wiring them to WhatsApp or Telegram, to understanding network traffic and cybersecurity.
+I’m a student and developer who learns by building in public. What started as a simple Python Telegram bot grew into a passion for AI agents, full-stack development, cybersecurity, and open source. I’m driven by curiosity and a desire to understand how things work under the hood.
 
 My philosophy is simple:
 > **`Build → Break → Understand → Improve → Repeat.`**
