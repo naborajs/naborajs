@@ -51,7 +51,7 @@ I started with a Python bot for Telegram. Now I build Android apps, desktop tool
 | 🎙️ **[NaboVox](https://naborajs.me/portfolio)** | A Windows voice assistant that can follow what’s on screen. I plan to open-source it. | `Rust` `Gemini Live` | — |
 
 <!-- stars -->
-⭐ **334 stars** across my public repositories, excluding forks.
+⭐ **336 stars** across my public repositories, excluding forks.
 <!-- /stars -->
 
 [Browse all public repositories →](https://github.com/naborajs?tab=repositories)
